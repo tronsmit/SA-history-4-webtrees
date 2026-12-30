@@ -19,7 +19,7 @@ declare(strict_types=1);
 
 namespace Fisharebest\Webtrees\Module;
 
-use Illuminate\Support\Collection;
+use Fisharebest\Collection\Collection;
 
 /**
  * Class SAHistory
@@ -99,7 +99,7 @@ return new class extends AbstractModule implements ModuleCustomInterface, Module
      *
      * @return Collection<string>
      */
-    public function historicEventsAll($language_tag): Collection
+    public function historicEventsAll(string $language_tag): Collection
     {
         switch ($language_tag) {
             case 'af':
