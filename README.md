@@ -1,6 +1,16 @@
 # SA-history-4-webtrees
-Release: 1.1.0 Implements South African historic events for webtrees 2.1.x (not 2.2.x)
+Implements South African historic events for [webtrees](https://webtrees.net).
 
 ## Installation
 
-Copy these files to a new subfolder in the modules_4 folder on your [webtrees](https://webtrees.net) installation (the name is your choice, but should not contain a "."). Activate the module from the control panel. It will be found under Historic Events.
+1. Download the ZIP archive from the [Releases](../../releases) page that matches your webtrees version (avoid downloading `main` directly).
+2. Extract the files to a new subfolder inside `modules_v4` on your webtrees installation (the folder name is your choice, as long as it does not contain a `.`).
+3. Activate the module from the Control Panel.
+
+## Compatibility
+
+| Module version | webtrees version | Tag | Release / Status |
+| --- | --- | --- | --- |
+| 1.1.0 | 2.1.x | `v1.1.0` | For webtrees 2.1.x |
+| 2.2.0 | 2.2.x | `v2.2.0` | For webtrees 2.2.x |
+| 2.3.0 *(upcoming)* | 2.3.x *(in dev)* | — | Planned once 2.3 enters beta |
